@@ -12,10 +12,10 @@ public class Student {
 //attributes
     private String studentNumber;
     private String studentName;
-    private float quiz1;
-    private float quiz2;
-    private float quiz3;
-    private float averageGrade;
+    private float milestone1;
+    private float milestone2;
+    private float terminalAssessment;
+    private float totalGrade;
 
 //getter and setter methods
 //getter methods
@@ -27,20 +27,20 @@ public class Student {
         return studentName;
     }
 
-    public String getQuiz1() {
-        return String.valueOf(quiz1);
+    public String getMS1() {
+        return String.valueOf(milestone1);
     }
 
-    public String getQuiz2() {
-        return String.valueOf(quiz2);
+    public String getMS2() {
+        return String.valueOf(milestone2);
     }
 
-    public String getQuiz3() {
-        return String.valueOf(quiz3);
+    public String getTA() {
+        return String.valueOf(terminalAssessment);
     }
 
     public String getAveGrade() {
-        return String.valueOf(averageGrade);
+        return String.valueOf(totalGrade);
     }
 
 //setter methods
@@ -52,21 +52,21 @@ public class Student {
         studentName = studName;
     }
 
-    public void setQuiz1(float q1) {
-        quiz1 = q1;
+    public void setMS1(float q1) {
+        milestone1 = q1;
     }
 
-    public void setQuiz2(float q2) {
-        quiz2 = q2;
+    public void setMS2(float q2) {
+        milestone2 = q2;
     }
 
-    public void setQuiz3(float q3) {
-        quiz3 = q3;
+    public void setTA(float q3) {
+        terminalAssessment = q3;
     }
 
 //methods
     public float computeAverage() {
-        averageGrade = (quiz1 + quiz2 + quiz3) / 3;
-    return averageGrade;
+        totalGrade = (milestone1 + milestone2 + terminalAssessment);
+    return totalGrade;
     }
 }
